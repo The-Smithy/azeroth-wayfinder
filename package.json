@@ -44,5 +44,19 @@
     "typescript": "~5.9.3",
     "vite": "^8.3.6",
     "vitest": "^5.1.0"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    },
+    "@vercel/nft": {
+      "glob": "^14.0.6"
+    },
+    "@netlify/zip-it-and-ship-it": {
+      "minimatch": "^11.0.10"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
